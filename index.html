@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Wealth Management</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <div id="loginView" class="login-screen">
+      <div class="login-card glass-card">
+        <div class="brand-badge">
+          <i class="fa-solid fa-chart-pie"></i>
+        </div>
+        <h1>Digital Wealth Management</h1>
+        <p>Securely track income, spending, goals, and investments in one intuitive dashboard.</p>
+        <form id="loginForm" class="auth-form">
+          <input type="email" id="email" placeholder="Email address" value="demo@dwl.com" required />
+          <input type="password" id="password" placeholder="Password" value="demo1234" required />
+          <button type="submit">Sign In</button>
+        </form>
+        <p class="hint">Demo credentials: demo@dwl.com / demo1234</p>
+      </div>
+    </div>
+
+    <div id="appShell" class="app-shell hidden">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-badge">
+            <i class="fa-solid fa-sparkles"></i>
+          </div>
+          <div>
+            <h2>DWL</h2>
+            <p>Wealth OS</p>
+          </div>
+        </div>
+
+        <nav class="nav-links">
+          <button class="nav-item active" data-view="dashboard"><i class="fa-solid fa-house"></i><span>Dashboard</span></button>
+          <button class="nav-item" data-view="financial"><i class="fa-solid fa-wallet"></i><span>Financial Details</span></button>
+          <button class="nav-item" data-view="expense"><i class="fa-solid fa-chart-column"></i><span>Expense Analysis</span></button>
+          <button class="nav-item" data-view="savings"><i class="fa-solid fa-piggy-bank"></i><span>Savings Goals</span></button>
+          <button class="nav-item" data-view="investments"><i class="fa-solid fa-arrow-trend-up"></i><span>Investments</span></button>
+          <button class="nav-item" data-view="budget"><i class="fa-solid fa-file-invoice-dollar"></i><span>Budget Planner</span></button>
+          <button class="nav-item" data-view="suggestions"><i class="fa-solid fa-lightbulb"></i><span>Financial Suggestions</span></button>
+          <button class="nav-item" data-view="reports"><i class="fa-solid fa-file-lines"></i><span>Reports</span></button>
+          <button class="nav-item" data-view="notifications"><i class="fa-solid fa-bell"></i><span>Notifications</span></button>
+          <button class="nav-item" data-view="profile"><i class="fa-solid fa-user"></i><span>Profile</span></button>
+        </nav>
+      </aside>
+
+      <div class="main-panel">
+        <header class="topbar glass-card">
+          <button class="menu-toggle" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
+          <div>
+            <p class="eyebrow">Good afternoon</p>
+            <h3>Welcome back, Maya</h3>
+          </div>
+          <div class="topbar-actions">
+            <button class="icon-btn" id="searchBtn" title="Search reports"><i class="fa-solid fa-magnifying-glass"></i></button>
+            <button class="icon-btn" id="notifyBtn" title="Open notifications"><i class="fa-solid fa-bell"></i></button>
+            <div class="avatar">MN</div>
+          </div>
+        </header>
+
+        <main class="content-area">
+          <section id="dashboardView" class="view-section active">
+            <div id="dashboardContent"></div>
+          </section>
+
+          <section id="financialView" class="view-section">
+            <div id="financialContent"></div>
+          </section>
+
+          <section id="expenseView" class="view-section">
+            <div id="expenseContent"></div>
+          </section>
+
+          <section id="savingsView" class="view-section">
+            <div id="savingsContent"></div>
+          </section>
+
+          <section id="investmentsView" class="view-section">
+            <div id="investmentsContent"></div>
+          </section>
+
+          <section id="budgetView" class="view-section">
+            <div id="budgetContent"></div>
+          </section>
+
+          <section id="suggestionsView" class="view-section">
+            <div id="suggestionsContent"></div>
+          </section>
+
+          <section id="reportsView" class="view-section">
+            <div id="reportsContent"></div>
+          </section>
+
+          <section id="notificationsView" class="view-section">
+            <div id="notificationsContent"></div>
+          </section>
+
+          <section id="profileView" class="view-section">
+            <div id="profileContent"></div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
